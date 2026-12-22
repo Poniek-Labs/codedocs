@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(lib\.php|README\.txt)$">
+  Require all denied
+</FilesMatch>
